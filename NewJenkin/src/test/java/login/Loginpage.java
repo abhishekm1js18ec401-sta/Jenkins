@@ -3,12 +3,13 @@ package login;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
 
 import utility.FileUtility;
 
 public class Loginpage {
-
-	public static void main(String[] args) throws Throwable {
+@Test
+	public  void getdata() throws Throwable {
 //		FileUtility fLib=new FileUtility();
 //		String BROWSER=fLib.getDataFromPropertiesFile("browser");
 //		String URL=fLib.getDataFromPropertiesFile("url");	
@@ -33,6 +34,7 @@ public class Loginpage {
 		driver.findElement(By.name("user_name")).sendKeys(un);
 		driver.findElement(By.name("pwd")).sendKeys(pwd);
 		driver.findElement(By.xpath("//button[text()='login']")).click();
+		System.out.println("test");
 	}
 
 }
